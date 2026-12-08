@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-label="04 running_services">
-<title>04 / running_services</title>
-<rect width="1200" height="52" rx="10" fill="#131C31"/>
-<path d="M10 0H86L108 26L86 52H10Q0 52 0 42V10Q0 0 10 0Z" fill="#C084FC"/>
-<path d="M86 0H374.0L396.0 26L374.0 52H86L108 26Z" fill="#24314F"/>
-<text x="43" y="33" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="20" font-weight="bold" fill="#0B0F19" text-anchor="middle" xml:space="preserve" >04</text>
-<text x="120" y="33" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="20" font-weight="bold" fill="#E2E8F0" text-anchor="start" xml:space="preserve" >running_services</text>
-<text x="1176" y="32" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="15" font-weight="normal" fill="#64748B" text-anchor="end" xml:space="preserve" >systemctl --user</text>
-<circle cx="1014" cy="26" r="5" fill="#C084FC"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="05 / running_services">
+<title>05 / running_services</title>
+<rect width="1200" height="56" rx="10" fill="#131C31"/>
+<path d="M10 0H84L108 28L84 56H10Q0 56 0 46V10Q0 0 10 0Z" fill="#22D3EE"/>
+<path d="M84 0H343L367 28L343 56H84L108 28Z" fill="#24314F"/>
+<text x="44" y="36" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve" textLength="26.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#0B0F19">05</tspan></text>
+<text x="120" y="36" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="22" font-weight="bold" text-anchor="start" xml:space="preserve" textLength="211.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#E2E8F0">running_services</tspan></text>
+<circle cx="994" cy="28" r="5" fill="#22D3EE"/>
+<text x="1170" y="34" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="normal" text-anchor="end" xml:space="preserve" textLength="153.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#64748B">systemctl --user</tspan></text>
 </svg>
