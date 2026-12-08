@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-label="01 about_me">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="01 / about_me">
 <title>01 / about_me</title>
-<rect width="1200" height="52" rx="10" fill="#131C31"/>
-<path d="M10 0H86L108 26L86 52H10Q0 52 0 42V10Q0 0 10 0Z" fill="#60A5FA"/>
-<path d="M86 0H258.0L280.0 26L258.0 52H86L108 26Z" fill="#24314F"/>
-<text x="43" y="33" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="20" font-weight="bold" fill="#0B0F19" text-anchor="middle" xml:space="preserve" >01</text>
-<text x="120" y="33" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="20" font-weight="bold" fill="#E2E8F0" text-anchor="start" xml:space="preserve" >about_me</text>
-<text x="1176" y="32" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="15" font-weight="normal" fill="#64748B" text-anchor="end" xml:space="preserve" >~/profile/about</text>
-<circle cx="1023" cy="26" r="5" fill="#60A5FA"/>
+<rect width="1200" height="56" rx="10" fill="#131C31"/>
+<path d="M10 0H84L108 28L84 56H10Q0 56 0 46V10Q0 0 10 0Z" fill="#60A5FA"/>
+<path d="M84 0H238L262 28L238 56H84L108 28Z" fill="#24314F"/>
+<text x="44" y="36" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve" textLength="26.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#0B0F19">01</tspan></text>
+<text x="120" y="36" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="22" font-weight="bold" text-anchor="start" xml:space="preserve" textLength="105.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#E2E8F0">about_me</tspan></text>
+<circle cx="1004" cy="28" r="5" fill="#60A5FA"/>
+<text x="1170" y="34" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="normal" text-anchor="end" xml:space="preserve" textLength="144.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#64748B">~/profile/about</tspan></text>
 </svg>

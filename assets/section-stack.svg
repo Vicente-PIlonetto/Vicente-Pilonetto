@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-label="02 installed_packages">
-<title>02 / installed_packages</title>
-<rect width="1200" height="52" rx="10" fill="#131C31"/>
-<path d="M10 0H86L108 26L86 52H10Q0 52 0 42V10Q0 0 10 0Z" fill="#4ADE80"/>
-<path d="M86 0H403.0L425.0 26L403.0 52H86L108 26Z" fill="#24314F"/>
-<text x="43" y="33" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="20" font-weight="bold" fill="#0B0F19" text-anchor="middle" xml:space="preserve" >02</text>
-<text x="120" y="33" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="20" font-weight="bold" fill="#E2E8F0" text-anchor="start" xml:space="preserve" >installed_packages</text>
-<text x="1176" y="32" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="15" font-weight="normal" fill="#64748B" text-anchor="end" xml:space="preserve" >pacman -Qe</text>
-<circle cx="1068" cy="26" r="5" fill="#4ADE80"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="04 / installed_packages">
+<title>04 / installed_packages</title>
+<rect width="1200" height="56" rx="10" fill="#131C31"/>
+<path d="M10 0H84L108 28L84 56H10Q0 56 0 46V10Q0 0 10 0Z" fill="#FACC15"/>
+<path d="M84 0H370L394 28L370 56H84L108 28Z" fill="#24314F"/>
+<text x="44" y="36" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="22" font-weight="bold" text-anchor="middle" xml:space="preserve" textLength="26.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#0B0F19">04</tspan></text>
+<text x="120" y="36" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="22" font-weight="bold" text-anchor="start" xml:space="preserve" textLength="237.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#E2E8F0">installed_packages</tspan></text>
+<circle cx="1004" cy="28" r="5" fill="#FACC15"/>
+<text x="1170" y="34" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="normal" text-anchor="end" xml:space="preserve" textLength="144.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#64748B">/var/lib/pacman</tspan></text>
 </svg>

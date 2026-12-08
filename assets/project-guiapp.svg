@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-label="GUIapp: Python · FastAPI · C · React (in development)">
+<title>GUIapp: Python · FastAPI · C · React (in development)</title>
+<defs><clipPath id="w"><rect width="1200" height="168" rx="12"/></clipPath></defs>
+<g clip-path="url(#w)">
+<rect width="1200" height="168" fill="#0B0F19"/>
+<rect x="0" y="0" width="1200" height="36" fill="#131C31"/>
+<path d="M0 36H1200" stroke="#24314F" stroke-width="2"/>
+<text x="600" y="24" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" xml:space="preserve" textLength="302.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#94A3B8">vicente@workspace: ~/projects/guiapp</tspan></text>
+<g stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" fill="none">
+<path d="M1118 18h10"/><rect x="1142" y="13" width="10" height="10" rx="1.5"/>
+<path d="M1166 13l10 10M1176 13l-10 10" stroke="#F87171"/>
+</g>
+<text x="36" y="86" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="240.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#64748B">02 </tspan><tspan fill="#64748B">~/projects/</tspan><tspan fill="#E2E8F0">guiapp</tspan></text>
+<text x="36" y="136" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="40" font-weight="bold" text-anchor="start" xml:space="preserve" textLength="144.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#F8FAFC">GUIapp</tspan></text>
+<circle cx="562" cy="130" r="8" fill="#3572A5"/>
+<text x="916" y="137" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="end" xml:space="preserve" textLength="336.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#94A3B8">Python · FastAPI · C · React</tspan></text>
+<rect x="952" y="110" width="212" height="38" rx="19" fill="#FACC15" fill-opacity="0.14" stroke="#FACC15" stroke-opacity="0.55"/>
+<text x="1058" y="136" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="bold" text-anchor="middle" xml:space="preserve" textLength="168.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#FACC15">in development</tspan></text>
+</g>
+<rect x="1" y="1" width="1198" height="166" rx="11" fill="none" stroke="#24314F" stroke-width="2"/>
+</svg>

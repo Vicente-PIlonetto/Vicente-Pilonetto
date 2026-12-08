@@ -1,22 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="246" viewBox="0 0 580 246" role="img" aria-label="vicente@workspace: ~/projects/hlidskjalf">
-<title>vicente@workspace: ~/projects/hlidskjalf</title>
-<defs><clipPath id="r"><rect width="580" height="246" rx="12"/></clipPath></defs>
-<g clip-path="url(#r)">
-<rect width="580" height="246" fill="#0B0F19"/>
-<rect x="1" y="1" width="578" height="244" rx="11" fill="none" stroke="#24314F" stroke-width="2"/>
-<rect x="1" y="1" width="578" height="34" fill="#131C31"/>
-<path d="M1 35H579" stroke="#24314F" stroke-width="2"/>
-<text x="290.0" y="23" text-anchor="middle" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="13" fill="#94A3B8">vicente@workspace: ~/projects/hlidskjalf</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-label="Hliðskjálf: Rust · QUIC · Windows · Wayland (early release)">
+<title>Hliðskjálf: Rust · QUIC · Windows · Wayland (early release)</title>
+<defs><clipPath id="w"><rect width="1200" height="168" rx="12"/></clipPath></defs>
+<g clip-path="url(#w)">
+<rect width="1200" height="168" fill="#0B0F19"/>
+<rect x="0" y="0" width="1200" height="36" fill="#131C31"/>
+<path d="M0 36H1200" stroke="#24314F" stroke-width="2"/>
+<text x="600" y="24" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" xml:space="preserve" textLength="336.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#94A3B8">vicente@workspace: ~/projects/hlidskjalf</tspan></text>
 <g stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" fill="none">
-<path d="M498 18h9"/><rect x="520" y="13.5" width="9" height="9" rx="1.5"/><path d="M544 13.5l9 9M553 13.5l-9 9" stroke="#F87171"/>
+<path d="M1118 18h10"/><rect x="1142" y="13" width="10" height="10" rx="1.5"/>
+<path d="M1166 13l10 10M1176 13l-10 10" stroke="#F87171"/>
 </g>
-<text x="24" y="72" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="14" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve" ><tspan fill="#64748B">~/projects/</tspan><tspan fill="#E2E8F0">hlidskjalf</tspan></text>
-<text x="24" y="108" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="26" font-weight="bold" fill="#F8FAFC" text-anchor="start" xml:space="preserve" >Hliðskjálf</text>
-<text x="24" y="140" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="14.5" font-weight="normal" fill="#94A3B8" text-anchor="start" xml:space="preserve" >One mouse and keyboard for Windows and Linux machines over</text>
-<text x="24" y="162" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="14.5" font-weight="normal" fill="#94A3B8" text-anchor="start" xml:space="preserve" >the network, with screen-edge portals and paired devices.</text>
-<circle cx="30" cy="218" r="6" fill="#DEA584"/>
-<text x="44" y="223" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="13.5" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve" >Rust · Windows · Linux</text>
-<rect x="409" y="202" width="147" height="26" rx="13" fill="#4ADE80" fill-opacity="0.14" stroke="#4ADE80" stroke-opacity="0.5"/>
-<text x="482.5" y="220" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="13" font-weight="bold" fill="#4ADE80" text-anchor="middle" xml:space="preserve" >v0.1.1 released</text>
+<text x="36" y="86" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="288.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#64748B">04 </tspan><tspan fill="#64748B">~/projects/</tspan><tspan fill="#E2E8F0">hlidskjalf</tspan></text>
+<text x="36" y="136" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="40" font-weight="bold" text-anchor="start" xml:space="preserve" textLength="240.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#F8FAFC">Hliðskjálf</tspan></text>
+<circle cx="538" cy="130" r="8" fill="#DEA584"/>
+<text x="928" y="137" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="end" xml:space="preserve" textLength="372.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#94A3B8">Rust · QUIC · Windows · Wayland</tspan></text>
+<rect x="964" y="110" width="200" height="38" rx="19" fill="#60A5FA" fill-opacity="0.14" stroke="#60A5FA" stroke-opacity="0.55"/>
+<text x="1064" y="136" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="bold" text-anchor="middle" xml:space="preserve" textLength="156.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#60A5FA">early release</tspan></text>
 </g>
+<rect x="1" y="1" width="1198" height="166" rx="11" fill="none" stroke="#24314F" stroke-width="2"/>
 </svg>
