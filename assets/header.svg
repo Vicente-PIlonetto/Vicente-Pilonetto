@@ -1,50 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="vicente@workspace: ~">
-<title>vicente@workspace: ~</title>
-<defs><clipPath id="r"><rect width="1200" height="470" rx="12"/></clipPath></defs>
-<g clip-path="url(#r)">
-<rect width="1200" height="470" fill="#0B0F19"/>
-<rect x="1" y="1" width="1198" height="468" rx="11" fill="none" stroke="#24314F" stroke-width="2"/>
-<rect x="1" y="1" width="1198" height="34" fill="#131C31"/>
-<path d="M1 35H1199" stroke="#24314F" stroke-width="2"/>
-<text x="600.0" y="23" text-anchor="middle" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="13" fill="#94A3B8">vicente@workspace: ~</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="neofetch: Vicente Pilonetto, technical support and software developer">
+<title>neofetch: Vicente Pilonetto, technical support and software developer</title>
+<defs><clipPath id="w"><rect width="1200" height="520" rx="12"/></clipPath></defs>
+<g clip-path="url(#w)">
+<rect width="1200" height="520" fill="#0B0F19"/>
+<rect x="0" y="0" width="1200" height="36" fill="#131C31"/>
+<path d="M0 36H1200" stroke="#24314F" stroke-width="2"/>
+<text x="600" y="24" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" xml:space="preserve" textLength="168.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#94A3B8">vicente@workspace: ~</tspan></text>
 <g stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" fill="none">
-<path d="M1118 18h9"/><rect x="1140" y="13.5" width="9" height="9" rx="1.5"/><path d="M1164 13.5l9 9M1173 13.5l-9 9" stroke="#F87171"/>
+<path d="M1118 18h10"/><rect x="1142" y="13" width="10" height="10" rx="1.5"/>
+<path d="M1166 13l10 10M1176 13l-10 10" stroke="#F87171"/>
 </g>
-<text x="32" y="70" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="16" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve" ><tspan fill="#4ADE80">vicente</tspan><tspan fill="#94A3B8">@</tspan><tspan fill="#60A5FA">workspace</tspan><tspan fill="#C084FC"> ~ </tspan><tspan fill="#94A3B8">$ </tspan><tspan fill="#E2E8F0">neofetch</tspan></text>
-<text x="60" y="128" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="22" font-weight="bold" fill="#F8FAFC" text-anchor="start" xml:space="preserve" >        .--.       </text>
-<text x="60" y="158" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="22" font-weight="bold" fill="#F8FAFC" text-anchor="start" xml:space="preserve" >       |o_o |      </text>
-<text x="60" y="188" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="22" font-weight="bold" fill="#FACC15" text-anchor="start" xml:space="preserve" >       |:_/ |      </text>
-<text x="60" y="218" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="22" font-weight="bold" fill="#F8FAFC" text-anchor="start" xml:space="preserve" >      //   \ \     </text>
-<text x="60" y="248" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="22" font-weight="bold" fill="#F8FAFC" text-anchor="start" xml:space="preserve" >     (|     | )    </text>
-<text x="60" y="278" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="22" font-weight="bold" fill="#F8FAFC" text-anchor="start" xml:space="preserve" >    /&#x27;\_   _/`\    </text>
-<text x="60" y="308" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="22" font-weight="bold" fill="#FACC15" text-anchor="start" xml:space="preserve" >    \___)=(___/    </text>
-<text x="430" y="110" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="22" font-weight="bold" fill="#E2E8F0" text-anchor="start" xml:space="preserve" ><tspan fill="#22D3EE">vicente</tspan><tspan fill="#94A3B8">@</tspan><tspan fill="#22D3EE">workspace</tspan></text>
-<text x="430" y="132" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="16" font-weight="normal" fill="#64748B" text-anchor="start" xml:space="preserve" >────────────────────────────────</text>
-<text x="430" y="162" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="17" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve" ><tspan fill="#60A5FA">OS</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#E2E8F0">Arch Linux x86_64</tspan></text>
-<text x="430" y="189" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="17" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve" ><tspan fill="#60A5FA">Host</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#E2E8F0">github.com/Vicente-PIlonetto</tspan></text>
-<text x="430" y="216" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="17" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve" ><tspan fill="#60A5FA">Kernel</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#E2E8F0">software developer</tspan></text>
-<text x="430" y="243" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="17" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve" ><tspan fill="#60A5FA">Shell</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#E2E8F0">zsh</tspan></text>
-<text x="430" y="270" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="17" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve" ><tspan fill="#60A5FA">Langs</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#E2E8F0">Kotlin · C++ · Python · Rust · SQL · C</tspan></text>
-<text x="430" y="297" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="17" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve" ><tspan fill="#60A5FA">Focus</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#E2E8F0">native apps / systems / games</tspan></text>
-<text x="430" y="324" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="17" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve" ><tspan fill="#60A5FA">Distro</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#E2E8F0">Harpia Linux (LFS, in progress)</tspan></text>
-<text x="430" y="351" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="17" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve" ><tspan fill="#60A5FA">Shipping</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#E2E8F0">Listonatha · Sessão · Hliðskjálf</tspan></text>
-<rect x="430" y="384" width="34" height="16" fill="#1E293B"/>
-<rect x="464" y="384" width="34" height="16" fill="#F87171"/>
-<rect x="498" y="384" width="34" height="16" fill="#4ADE80"/>
-<rect x="532" y="384" width="34" height="16" fill="#FACC15"/>
-<rect x="566" y="384" width="34" height="16" fill="#60A5FA"/>
-<rect x="600" y="384" width="34" height="16" fill="#C084FC"/>
-<rect x="634" y="384" width="34" height="16" fill="#22D3EE"/>
-<rect x="668" y="384" width="34" height="16" fill="#CBD5E1"/>
-<rect x="430" y="400" width="34" height="16" fill="#475569"/>
-<rect x="464" y="400" width="34" height="16" fill="#FCA5A5"/>
-<rect x="498" y="400" width="34" height="16" fill="#86EFAC"/>
-<rect x="532" y="400" width="34" height="16" fill="#FDE68A"/>
-<rect x="566" y="400" width="34" height="16" fill="#93C5FD"/>
-<rect x="600" y="400" width="34" height="16" fill="#D8B4FE"/>
-<rect x="634" y="400" width="34" height="16" fill="#67E8F9"/>
-<rect x="668" y="400" width="34" height="16" fill="#F8FAFC"/>
-<text x="32" y="444" font-family="JetBrains Mono, Fira Code, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="16" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve" ><tspan fill="#4ADE80">vicente</tspan><tspan fill="#94A3B8">@</tspan><tspan fill="#60A5FA">workspace</tspan><tspan fill="#C084FC"> ~ </tspan><tspan fill="#94A3B8">$ </tspan><tspan fill="#E2E8F0"></tspan></text>
-<rect x="243" y="430" width="10" height="18" fill="#E2E8F0"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/></rect>
+<text x="36" y="78" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="360.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#4ADE80">vicente</tspan><tspan fill="#94A3B8">@</tspan><tspan fill="#60A5FA">workspace</tspan><tspan fill="#C084FC"> ~ </tspan><tspan fill="#94A3B8">$ </tspan><tspan fill="#E2E8F0">neofetch</tspan></text>
+<text x="56" y="162" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="24" font-weight="bold" text-anchor="start" xml:space="preserve" textLength="273.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#F8FAFC">        .--.       </tspan></text>
+<text x="56" y="196" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="24" font-weight="bold" text-anchor="start" xml:space="preserve" textLength="273.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#F8FAFC">       |o_o |      </tspan></text>
+<text x="56" y="230" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="24" font-weight="bold" text-anchor="start" xml:space="preserve" textLength="273.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#FACC15">       |:_/ |      </tspan></text>
+<text x="56" y="264" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="24" font-weight="bold" text-anchor="start" xml:space="preserve" textLength="273.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#F8FAFC">      //   \ \     </tspan></text>
+<text x="56" y="298" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="24" font-weight="bold" text-anchor="start" xml:space="preserve" textLength="273.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#F8FAFC">     (|     | )    </tspan></text>
+<text x="56" y="332" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="24" font-weight="bold" text-anchor="start" xml:space="preserve" textLength="273.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#F8FAFC">    /'\_   _/`\    </tspan></text>
+<text x="56" y="366" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="24" font-weight="bold" text-anchor="start" xml:space="preserve" textLength="273.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#FACC15">    \___)=(___/    </tspan></text>
+<text x="450" y="120" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="24" font-weight="bold" text-anchor="start" xml:space="preserve" textLength="244.8" lengthAdjust="spacingAndGlyphs"><tspan fill="#22D3EE">vicente</tspan><tspan fill="#94A3B8">@</tspan><tspan fill="#22D3EE">workspace</tspan></text>
+<text x="450" y="146" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="432.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#64748B">────────────────────────────────────</tspan></text>
+<text x="450" y="180" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="36.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#60A5FA">OS</tspan><tspan fill="#94A3B8">:</tspan></text>
+<text x="546" y="180" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="204.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#E2E8F0">Arch Linux x86_64</tspan></text>
+<text x="450" y="210" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="60.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#60A5FA">Host</tspan><tspan fill="#94A3B8">:</tspan></text>
+<text x="546" y="210" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="336.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#E2E8F0">github.com/Vicente-PIlonetto</tspan></text>
+<text x="450" y="240" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="60.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#60A5FA">Role</tspan><tspan fill="#94A3B8">:</tspan></text>
+<text x="546" y="240" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="384.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#E2E8F0">technical support / software dev</tspan></text>
+<text x="450" y="270" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="60.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#60A5FA">Work</tspan><tspan fill="#94A3B8">:</tspan></text>
+<text x="546" y="270" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="300.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#E2E8F0">De Paris Sistemas (GDOOR)</tspan></text>
+<text x="450" y="300" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="72.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#60A5FA">Study</tspan><tspan fill="#94A3B8">:</tspan></text>
+<text x="546" y="300" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="396.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#E2E8F0">Computer Science @ IFC (enrolled)</tspan></text>
+<text x="450" y="330" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="72.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#60A5FA">Langs</tspan><tspan fill="#94A3B8">:</tspan></text>
+<text x="546" y="330" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="456.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#E2E8F0">Kotlin · C · C++ · Python · Rust · SQL</tspan></text>
+<text x="450" y="360" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="36.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#60A5FA">DB</tspan><tspan fill="#94A3B8">:</tspan></text>
+<text x="546" y="360" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="360.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#E2E8F0">Firebird · SQLite · PostgreSQL</tspan></text>
+<text x="450" y="390" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="84.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#60A5FA">Locale</tspan><tspan fill="#94A3B8">:</tspan></text>
+<text x="546" y="390" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="336.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#E2E8F0">pt-BR (native) · en (fluent)</tspan></text>
+<rect x="450" y="430" width="36" height="18" fill="#1E293B"/>
+<rect x="486" y="430" width="36" height="18" fill="#F87171"/>
+<rect x="522" y="430" width="36" height="18" fill="#4ADE80"/>
+<rect x="558" y="430" width="36" height="18" fill="#FACC15"/>
+<rect x="594" y="430" width="36" height="18" fill="#60A5FA"/>
+<rect x="630" y="430" width="36" height="18" fill="#C084FC"/>
+<rect x="666" y="430" width="36" height="18" fill="#22D3EE"/>
+<rect x="702" y="430" width="36" height="18" fill="#CBD5E1"/>
+<rect x="450" y="448" width="36" height="18" fill="#475569"/>
+<rect x="486" y="448" width="36" height="18" fill="#FCA5A5"/>
+<rect x="522" y="448" width="36" height="18" fill="#86EFAC"/>
+<rect x="558" y="448" width="36" height="18" fill="#FDE68A"/>
+<rect x="594" y="448" width="36" height="18" fill="#93C5FD"/>
+<rect x="630" y="448" width="36" height="18" fill="#D8B4FE"/>
+<rect x="666" y="448" width="36" height="18" fill="#67E8F9"/>
+<rect x="702" y="448" width="36" height="18" fill="#F8FAFC"/>
+<text x="36" y="494" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="20" font-weight="normal" text-anchor="start" xml:space="preserve" textLength="264.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#4ADE80">vicente</tspan><tspan fill="#94A3B8">@</tspan><tspan fill="#60A5FA">workspace</tspan><tspan fill="#C084FC"> ~ </tspan><tspan fill="#94A3B8">$ </tspan></text>
+<rect x="302.0" y="477.0" width="11.0" height="22.0" fill="#E2E8F0"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/></rect>
 </g>
+<rect x="1" y="1" width="1198" height="518" rx="11" fill="none" stroke="#24314F" stroke-width="2"/>
 </svg>
