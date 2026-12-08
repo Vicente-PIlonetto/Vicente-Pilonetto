@@ -34,7 +34,7 @@ method     = reproduce > read the logs > find the cause > fix > automate
 <img src="./assets/section-experience.svg" alt="02 / experience" width="100%" />
 
 **Technical Support · De Paris Sistemas** · *current*\
-Support for [GDOOR](https://www.gdoor.com.br) business management software.
+Support for GDOOR business management software.
 
 - Remote assistance for customers, from first contact to resolution.
 - Windows troubleshooting on customer machines.
