@@ -11,6 +11,8 @@
 
 <img src="./assets/section-about.svg" alt="01 / About me" width="100%" />
 
+<img src="https://github.com/Vicente-PIlonetto.png?size=320" alt="Photo of Vicente Pilonetto" width="148" align="right" />
+
 I'm Vicente Pilonetto, a Computer Science student and software developer from Brazil, with professional experience in technical support.
 
 My day-to-day work is troubleshooting business software, tracking down database inconsistencies, reading logs and helping customers remotely until the problem is actually solved.

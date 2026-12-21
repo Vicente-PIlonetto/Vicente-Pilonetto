@@ -93,7 +93,10 @@ header.top.scrolled{box-shadow:var(--vytra-shadow)}
 .rotator span.out{opacity:0;transform:translateY(-60%)}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .cta .vytra-btn{min-height:46px;padding:0 20px;font-size:14px;text-decoration:none}
-.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;perspective:900px}
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:dense;gap:12px;perspective:900px}
+.cell.photo{grid-row:span 2;margin:0;padding:0;overflow:hidden;position:relative}
+.cell.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.cell.photo:hover img{transform:scale(1.04)}
 .cell{padding:16px;min-height:96px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;border-radius:var(--vytra-radius-md);opacity:0;transform:translateY(24px) rotateX(-18deg);animation:cell .8s var(--ease) both;animation-delay:calc(.25s + var(--i) * 90ms);transition:transform .35s var(--ease),border-color var(--vytra-transition)}
 .cell:hover{transform:translateY(-3px);border-color:var(--vytra-accent)}
 .cell small{font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--vytra-muted)}
@@ -123,14 +126,15 @@ header.top.scrolled{box-shadow:var(--vytra-shadow)}
     <div class="scroll-hint rv" style="--i:4"><i></i>Scroll</div>
   </div>
   <div class="mosaic" aria-label="Quick facts">
-    <div class="cell vytra-surface acc w2" style="--i:0"><small>Role</small><b>Support &amp; Software Dev</b></div>
-    <div class="cell vytra-surface" style="--i:1"><small>OS</small><b>Arch Linux</b></div>
-    <div class="cell vytra-surface" style="--i:2"><small>Locale</small><b>pt-BR · en</b></div>
+    <figure class="cell photo vytra-surface" style="--i:0"><img src="https://github.com/Vicente-PIlonetto.png?size=400" alt="Photo of Vicente Pilonetto" width="200" height="200" decoding="async"></figure>
+    <div class="cell vytra-surface acc w2" style="--i:1"><small>Role</small><b>Support &amp; Software Dev</b></div>
+    <div class="cell vytra-surface" style="--i:2"><small>OS</small><b>Arch Linux</b></div>
     <div class="cell vytra-surface w2" style="--i:3"><small>Work</small><b>De Paris Sistemas</b></div>
-    <div class="cell vytra-surface w2" style="--i:4"><small>Study</small><b>Computer Science @ IFC</b></div>
-    <div class="cell vytra-surface w4" style="--i:5"><small>Languages</small><b>Kotlin · C · C++ · Python · Rust · SQL</b></div>
-    <div class="cell vytra-surface w3" style="--i:6"><small>Databases</small><b>Firebird · SQLite · PostgreSQL</b></div>
-    <div class="cell vytra-surface mut" style="--i:7"><small>UI</small><b>Vytra</b></div>
+    <div class="cell vytra-surface" style="--i:4"><small>Locale</small><b>pt-BR · en</b></div>
+    <div class="cell vytra-surface w2" style="--i:5"><small>Study</small><b>Computer Science @ IFC</b></div>
+    <div class="cell vytra-surface w2" style="--i:6"><small>Databases</small><b>Firebird · SQLite · PostgreSQL</b></div>
+    <div class="cell vytra-surface w3" style="--i:7"><small>Languages</small><b>Kotlin · C · C++ · Python · Rust · SQL</b></div>
+    <div class="cell vytra-surface mut" style="--i:8"><small>UI</small><b>Vytra</b></div>
   </div>
 </section>
 
@@ -290,7 +294,8 @@ header.top.scrolled{box-shadow:var(--vytra-shadow)}
 <style>
 .contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(28px,4vw,48px);border-radius:var(--vytra-radius-lg)}
 .contact h2{font-size:clamp(34px,5vw,58px)}
-.contact .logo-wrap{height:44px;margin-bottom:28px}
+.contact .logo-wrap{height:44px;margin-bottom:20px}
+.contact .me{display:block;width:64px;height:64px;border-radius:var(--vytra-radius-md);border:1px solid var(--vytra-border);object-fit:cover;margin-bottom:20px}
 .links-list{display:grid;gap:8px}
 .ln{display:grid;grid-template-columns:100px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 16px;text-decoration:none;transition:border-color var(--vytra-transition),transform .25s var(--ease)}
 a.ln:hover{border-color:var(--vytra-accent);transform:translateX(4px)}
@@ -307,6 +312,7 @@ footer a{color:var(--vytra-accent);text-decoration:none}
   <div class="contact vytra-surface rv">
     <div>
       <div class="logo-wrap"><svg class="logo" viewBox="0 0 426 176" role="img" aria-label="Vyko"><g><rect class="t" x="0.0" y="24.0" width="27.9" height="27.9" rx="2.2"/><rect class="g" x="28.4" y="58.5" width="26.9" height="26.9" rx="2.2"/><rect class="t" x="55.8" y="92.1" width="27.9" height="27.9" rx="2.2"/><rect class="g" x="84.2" y="58.5" width="26.9" height="26.9" rx="2.2"/><rect class="t" x="111.6" y="24.0" width="27.9" height="27.9" rx="2.2"/></g><path class="w" d="M242.1 31.6 189.6 161.6H177.8L195 119.5L158.7 31.6H171.2L201.3 107.1L230.4 31.6ZM305.2 120 268.8 80.3V120H257.4V0.2H268.8V71.1L304.4 31.6H320.2L278.3 75.7L320.6 120ZM330 75.8Q330 62.1 335.8 51.8Q341.6 41.5 351.6 35.9Q361.7 30.3 374.1 30.3Q386.6 30.3 396.7 35.9Q406.8 41.5 412.6 51.8Q418.3 62.1 418.3 75.8Q418.3 89.4 412.5 99.8Q406.7 110.1 396.5 115.7Q386.3 121.3 373.8 121.3Q361.4 121.3 351.4 115.7Q341.4 110.1 335.7 99.8Q330 89.6 330 75.8ZM406.7 75.8Q406.7 64.2 402.1 56.1Q397.6 48.1 390.2 44.2Q382.7 40.2 374 40.2Q365.2 40.2 357.8 44.2Q350.3 48.1 345.9 56.1Q341.4 64.2 341.4 75.8Q341.4 87.5 345.9 95.5Q350.3 103.5 357.7 107.5Q365.1 111.4 373.8 111.4Q382.6 111.4 390 107.5Q397.5 103.5 402.1 95.5Q406.7 87.5 406.7 75.8Z"/></svg></div>
+      <img class="me" src="https://github.com/Vicente-PIlonetto.png?size=160" alt="" width="64" height="64" loading="lazy" decoding="async">
       <h2>Let's build something.</h2>
       <p class="muted" style="margin-top:14px">Open to technical support and software engineering roles.</p>
     </div>
