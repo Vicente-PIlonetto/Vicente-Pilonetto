@@ -15,19 +15,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap">
-<link rel="stylesheet" href="assets/vytra.css">
+<!-- Vytra UI, straight from github.com/Vicente-PIlonetto/VytraUI (pinned commit) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Vicente-PIlonetto/VytraUI@b828ea037911c3d356302384383df3d88080f0ad/packages/css/dist/vytra.css">
 <style>
 :root{--max:1160px;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--vytra-bg);color:var(--vytra-text);font:16px/1.6 var(--vytra-font);overflow-x:clip;transition:background var(--vytra-transition),color var(--vytra-transition)}
+body{margin:0;font-size:16px;line-height:1.6;overflow-x:clip;transition:background var(--vytra-transition),color var(--vytra-transition)}
 a{color:inherit}
 h1,h2,h3{margin:0;font-weight:300;letter-spacing:-.02em;line-height:1.08}
 p{margin:0}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
 .muted{color:var(--vytra-muted)}
-.glass{background:var(--vytra-glass);-webkit-backdrop-filter:blur(var(--vytra-blur));backdrop-filter:blur(var(--vytra-blur));border:1px solid var(--vytra-border);border-radius:var(--vytra-radius-md)}
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:var(--vytra-glass-solid)}}
+/* small chips and rows don't need the full surface shadow */
+.chips .vytra-surface,.method .vytra-surface,.seg.vytra-surface,.idx.vytra-surface,.stack li.vytra-surface{box-shadow:none}
 :focus-visible{outline:2px solid var(--vytra-accent);outline-offset:3px}
 .skip{position:absolute;left:-999px;top:8px;z-index:99}.skip:focus{left:16px}
 
@@ -53,31 +54,28 @@ p{margin:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
-<body>
+<body class="vytra-root">
 <a class="skip vytra-btn vytra-btn--primary" href="#main">Skip to content</a>
 <div class="bg" aria-hidden="true"><div class="grid"></div><div class="spot"></div></div>
 
 <style>
-header.top{position:sticky;top:0;z-index:30;border-radius:0;border-width:0 0 1px;transition:box-shadow var(--vytra-transition)}
+header.top{position:sticky;top:0;z-index:30;border-radius:0;border-width:0 0 1px;box-shadow:none;transition:box-shadow var(--vytra-transition)}
 header.top.scrolled{box-shadow:var(--vytra-shadow)}
 .nav{display:flex;align-items:center;gap:20px;height:68px}
 .brand{height:40px;display:block}
 .links{display:flex;gap:2px;margin-left:auto}
-.links a{padding:8px 12px;border-radius:var(--vytra-radius-md);color:var(--vytra-muted);text-decoration:none;font-size:14px;font-weight:500;transition:color var(--vytra-transition),background var(--vytra-transition)}
-.links a:hover{color:var(--vytra-text);background:var(--vytra-glass)}
-.links a.on{color:var(--vytra-text);box-shadow:inset 0 -2px var(--vytra-accent);border-radius:var(--vytra-radius-md) var(--vytra-radius-md) 0 0}
 .seg{display:flex;padding:3px;gap:2px}
 .seg button{min-height:32px;padding:0 10px;border:0;border-radius:var(--vytra-radius-sm);background:none;color:var(--vytra-muted);font:500 12px var(--vytra-font);cursor:pointer;transition:background var(--vytra-transition),color var(--vytra-transition)}
 .seg button[aria-pressed=true]{background:var(--vytra-accent);color:var(--vytra-on-accent)}
 @media(max-width:820px){.links{display:none}.seg{margin-left:auto}}
 </style>
-<header class="top glass" id="top">
+<header class="top vytra-surface" id="top">
   <div class="wrap nav">
     <a href="#hero" aria-label="Vyko, back to top" class="brand"><!--LOGO--></a>
     <nav class="links" aria-label="Sections">
-      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#stack">Stack</a><a href="#contact">Contact</a>
+      <a class="vytra-nav__link" href="#about">About</a><a class="vytra-nav__link" href="#experience">Experience</a><a class="vytra-nav__link" href="#projects">Projects</a><a class="vytra-nav__link" href="#stack">Stack</a><a class="vytra-nav__link" href="#contact">Contact</a>
     </nav>
-    <div class="seg glass" role="group" aria-label="Theme">
+    <div class="seg vytra-surface" role="group" aria-label="Theme">
       <button data-th="dark" aria-pressed="true">Dark</button><button data-th="light" aria-pressed="false">Light</button><button data-th="oled" aria-pressed="false">OLED</button>
     </div>
   </div>
@@ -125,14 +123,14 @@ header.top.scrolled{box-shadow:var(--vytra-shadow)}
     <div class="scroll-hint rv" style="--i:4"><i></i>Scroll</div>
   </div>
   <div class="mosaic" aria-label="Quick facts">
-    <div class="cell glass acc w2" style="--i:0"><small>Role</small><b>Support &amp; Software Dev</b></div>
-    <div class="cell glass" style="--i:1"><small>OS</small><b>Arch Linux</b></div>
-    <div class="cell glass" style="--i:2"><small>Locale</small><b>pt-BR · en</b></div>
-    <div class="cell glass w2" style="--i:3"><small>Work</small><b>De Paris Sistemas</b></div>
-    <div class="cell glass w2" style="--i:4"><small>Study</small><b>Computer Science @ IFC</b></div>
-    <div class="cell glass w4" style="--i:5"><small>Languages</small><b>Kotlin · C · C++ · Python · Rust · SQL</b></div>
-    <div class="cell glass w3" style="--i:6"><small>Databases</small><b>Firebird · SQLite · PostgreSQL</b></div>
-    <div class="cell glass mut" style="--i:7"><small>UI</small><b>Vytra</b></div>
+    <div class="cell vytra-surface acc w2" style="--i:0"><small>Role</small><b>Support &amp; Software Dev</b></div>
+    <div class="cell vytra-surface" style="--i:1"><small>OS</small><b>Arch Linux</b></div>
+    <div class="cell vytra-surface" style="--i:2"><small>Locale</small><b>pt-BR · en</b></div>
+    <div class="cell vytra-surface w2" style="--i:3"><small>Work</small><b>De Paris Sistemas</b></div>
+    <div class="cell vytra-surface w2" style="--i:4"><small>Study</small><b>Computer Science @ IFC</b></div>
+    <div class="cell vytra-surface w4" style="--i:5"><small>Languages</small><b>Kotlin · C · C++ · Python · Rust · SQL</b></div>
+    <div class="cell vytra-surface w3" style="--i:6"><small>Databases</small><b>Firebird · SQLite · PostgreSQL</b></div>
+    <div class="cell vytra-surface mut" style="--i:7"><small>UI</small><b>Vytra</b></div>
   </div>
 </section>
 
@@ -165,14 +163,14 @@ header.top.scrolled{box-shadow:var(--vytra-shadow)}
       <p class="muted rv" style="--i:1">My day-to-day work is troubleshooting business software, tracking down database inconsistencies, reading logs and helping customers remotely until the problem is actually solved.</p>
       <p class="muted rv" style="--i:2">I also build applications and internal tools for the problems I run into at work. Outside of that, my interests go from Android development and automation to operating systems and low-level programming.</p>
       <p class="rv" style="--i:3">I believe people who are willing to reinvent themselves are the ones who keep evolving.</p>
-      <div class="method rv" style="--i:4" aria-label="How I work"><span class="glass">reproduce</span><i>→</i><span class="glass">read the logs</span><i>→</i><span class="glass">find the cause</span><i>→</i><span class="glass">fix</span><i>→</i><span class="glass">automate</span></div>
+      <div class="method rv" style="--i:4" aria-label="How I work"><span class="vytra-surface">reproduce</span><i>→</i><span class="vytra-surface">read the logs</span><i>→</i><span class="vytra-surface">find the cause</span><i>→</i><span class="vytra-surface">fix</span><i>→</i><span class="vytra-surface">automate</span></div>
     </div>
     <div class="facts">
-      <div class="fact glass rv" style="--i:1"><small>Work</small><span>De Paris Sistemas (GDOOR support)</span></div>
-      <div class="fact glass rv" style="--i:2"><small>Education</small><span>Computer Science, Instituto Federal Catarinense (enrolled)</span></div>
-      <div class="fact glass rv" style="--i:3"><small>Languages</small><span>Kotlin · C · C++ · Python · Rust · SQL</span></div>
-      <div class="fact glass rv" style="--i:4"><small>Databases</small><span>Firebird · SQLite · PostgreSQL</span></div>
-      <div class="fact glass rv" style="--i:5"><small>Spoken</small><span>Portuguese (native) · English (fluent)</span></div>
+      <div class="fact vytra-surface rv" style="--i:1"><small>Work</small><span>De Paris Sistemas (GDOOR support)</span></div>
+      <div class="fact vytra-surface rv" style="--i:2"><small>Education</small><span>Computer Science, Instituto Federal Catarinense (enrolled)</span></div>
+      <div class="fact vytra-surface rv" style="--i:3"><small>Languages</small><span>Kotlin · C · C++ · Python · Rust · SQL</span></div>
+      <div class="fact vytra-surface rv" style="--i:4"><small>Databases</small><span>Firebird · SQLite · PostgreSQL</span></div>
+      <div class="fact vytra-surface rv" style="--i:5"><small>Spoken</small><span>Portuguese (native) · English (fluent)</span></div>
     </div>
   </div>
 </section>
@@ -193,7 +191,7 @@ header.top.scrolled{box-shadow:var(--vytra-shadow)}
 <section class="wrap sec" id="experience">
   <div class="head rv"><span class="n">02</span><h2>Experience</h2><span class="line"></span><span class="hint">where I work</span></div>
   <div class="timeline">
-    <article class="job glass rv">
+    <article class="job vytra-surface rv">
       <div class="when"><span class="badge now">Current</span><span class="muted">GDOOR software</span></div>
       <div>
         <h3>Technical Support</h3>
@@ -207,7 +205,7 @@ header.top.scrolled{box-shadow:var(--vytra-shadow)}
         </ul>
       </div>
     </article>
-    <article class="job glass rv" style="--i:1">
+    <article class="job vytra-surface rv" style="--i:1">
       <div class="when"><span class="badge">Previous · 1 year</span><span class="muted">Mossoft software</span></div>
       <div>
         <h3>Technical Support</h3>
@@ -218,7 +216,7 @@ header.top.scrolled{box-shadow:var(--vytra-shadow)}
         </ul>
       </div>
     </article>
-    <article class="job glass rv" style="--i:2">
+    <article class="job vytra-surface rv" style="--i:2">
       <div class="when"><span class="badge">Enrolled</span><span class="muted">Concórdia campus</span></div>
       <div>
         <h3>Computer Science</h3>
@@ -306,17 +304,17 @@ footer a{color:var(--vytra-accent);text-decoration:none}
 </style>
 <section class="wrap sec" id="contact">
   <div class="head rv"><span class="n">06</span><h2>Connect</h2><span class="line"></span><span class="hint">get in touch</span></div>
-  <div class="contact glass rv">
+  <div class="contact vytra-surface rv">
     <div>
       <div class="logo-wrap"><!--LOGO--></div>
       <h2>Let's build something.</h2>
       <p class="muted" style="margin-top:14px">Open to technical support and software engineering roles.</p>
     </div>
     <div class="links-list">
-      <a class="ln glass" href="https://www.linkedin.com/in/vicente-dagostin-pilonetto-95a16a336/"><small>LinkedIn</small><span>vicente-dagostin-pilonetto</span><em>↗</em></a>
-      <a class="ln glass" href="https://github.com/Vicente-PIlonetto"><small>GitHub</small><span>Vicente-PIlonetto</span><em>↗</em></a>
-      <a class="ln glass" href="https://github.com/Vicente-PIlonetto?tab=repositories"><small>Code</small><span>All repositories</span><em>↗</em></a>
-      <div class="ln glass"><small>Languages</small><span>Portuguese (native) · English (fluent)</span><em></em></div>
+      <a class="ln vytra-surface" href="https://www.linkedin.com/in/vicente-dagostin-pilonetto-95a16a336/"><small>LinkedIn</small><span>vicente-dagostin-pilonetto</span><em>↗</em></a>
+      <a class="ln vytra-surface" href="https://github.com/Vicente-PIlonetto"><small>GitHub</small><span>Vicente-PIlonetto</span><em>↗</em></a>
+      <a class="ln vytra-surface" href="https://github.com/Vicente-PIlonetto?tab=repositories"><small>Code</small><span>All repositories</span><em>↗</em></a>
+      <div class="ln vytra-surface"><small>Languages</small><span>Portuguese (native) · English (fluent)</span><em></em></div>
     </div>
   </div>
 </section>
@@ -376,16 +374,16 @@ const focus = [
 // ---------- render
 const statusClass = (s) => (s === "Released" ? "rel" : s === "Prototype" ? "pro" : "");
 $("#project-list").innerHTML = projects.map((p, i) => `
-  <article class="proj glass rv${p.wide ? " wide" : ""}" style="--i:${i % 2}">
-    <div class="top"><span class="idx glass">${String(i + 1).padStart(2, "0")}</span><h3>${esc(p.name)}</h3><span class="status ${statusClass(p.status)}">${esc(p.status)}</span></div>
+  <article class="proj vytra-surface rv${p.wide ? " wide" : ""}" style="--i:${i % 2}">
+    <div class="top"><span class="idx vytra-surface">${String(i + 1).padStart(2, "0")}</span><h3>${esc(p.name)}</h3><span class="status ${statusClass(p.status)}">${esc(p.status)}</span></div>
     <p>${esc(p.text)}</p>
-    <div class="chips">${p.stack.map((s) => `<span class="glass">${esc(s)}</span>`).join("")}</div>
+    <div class="chips">${p.stack.map((s) => `<span class="vytra-surface">${esc(s)}</span>`).join("")}</div>
     <div class="go">${p.links.map(([l, u]) => `<a href="${esc(u)}">${esc(l)}</a>`).join("")}</div>
   </article>`).join("");
 $("#stack-list").innerHTML = stack.map(([g, items], c) => `
-  <div class="rv" style="--i:${c}"><h3>${esc(g)}</h3><ul>${items.map((s) => `<li class="glass">${esc(s)}</li>`).join("")}</ul></div>`).join("");
+  <div class="rv" style="--i:${c}"><h3>${esc(g)}</h3><ul>${items.map((s) => `<li class="vytra-surface">${esc(s)}</li>`).join("")}</ul></div>`).join("");
 $("#focus-list").innerHTML = focus.map(([t, d], i) => `
-  <div class="ft glass rv" style="--i:${i}"><i></i><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join("");
+  <div class="ft vytra-surface rv" style="--i:${i}"><i></i><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join("");
 $("#year").textContent = new Date().getFullYear();
 
 // ---------- reveal on scroll
@@ -397,7 +395,7 @@ document.querySelectorAll(".rv, .head").forEach((el) => io.observe(el));
 // ---------- active nav link + header shadow
 const navLinks = [...document.querySelectorAll(".links a")];
 const spy = new IntersectionObserver((entries) => {
-  for (const e of entries) if (e.isIntersecting) navLinks.forEach((a) => a.classList.toggle("on", a.hash === "#" + e.target.id));
+  for (const e of entries) if (e.isIntersecting) navLinks.forEach((a) => a.toggleAttribute("aria-current", a.hash === "#" + e.target.id));
 }, { rootMargin: "-45% 0px -50% 0px" });
 ["about", "experience", "projects", "stack", "focus", "contact"].forEach((id) => spy.observe(document.getElementById(id)));
 const top = $("#top");
@@ -440,11 +438,11 @@ function setTheme(t) {
   root.setAttribute("data-vytra-theme", t);
   buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.th === t)));
   document.querySelector('meta[name="theme-color"]').content = t === "light" ? "#eef2f7" : t === "oled" ? "#000000" : "#10141c";
-  try { localStorage.setItem("vyko-theme", t); } catch (e) {}
+  try { localStorage.setItem("vyko-theme-v2", t); } catch (e) {}
 }
 let saved = null;
-try { saved = localStorage.getItem("vyko-theme"); } catch (e) {}
-setTheme(saved || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+try { saved = localStorage.getItem("vyko-theme-v2"); } catch (e) {}
+setTheme(saved || "dark");
 buttons.forEach((b) => b.addEventListener("click", () => setTheme(b.dataset.th)));
 }
 </script>
