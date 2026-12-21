@@ -2,6 +2,7 @@
   <img src="./assets/header.svg" alt="Vyko. Vicente Pilonetto, technical support and software developer at De Paris Sistemas, Computer Science student at IFC, Arch Linux user" width="100%" />
 
   <p>
+    <a href="https://vicente-pilonetto.github.io/Vicente-Pilonetto/"><b>Website</b></a> ·
     <a href="https://www.linkedin.com/in/vicente-dagostin-pilonetto-95a16a336/">LinkedIn</a> ·
     <a href="https://github.com/Vicente-PIlonetto">GitHub</a> ·
     <a href="https://github.com/Vicente-PIlonetto?tab=repositories">Repositories</a>
@@ -125,7 +126,7 @@ Node.js/Express with Socket.IO for real-time messages, SQLite, JWT sessions with
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/vicente-dagostin-pilonetto-95a16a336/) · [GitHub](https://github.com/Vicente-PIlonetto) · [All repositories](https://github.com/Vicente-PIlonetto?tab=repositories)
+[Website](https://vicente-pilonetto.github.io/Vicente-Pilonetto/) · [LinkedIn](https://www.linkedin.com/in/vicente-dagostin-pilonetto-95a16a336/) · [GitHub](https://github.com/Vicente-PIlonetto) · [All repositories](https://github.com/Vicente-PIlonetto?tab=repositories)
 
 <sub>Designed with <a href="https://github.com/Vicente-PIlonetto/VytraUI">Vytra UI</a> · Vyko</sub>
 
