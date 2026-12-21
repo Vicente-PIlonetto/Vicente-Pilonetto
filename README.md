@@ -1,8 +1,6 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="neofetch output for Vicente Pilonetto: Arch Linux, technical support and software developer at De Paris Sistemas, Computer Science student at IFC" width="100%" />
+  <img src="./assets/header.svg" alt="Vyko. Vicente Pilonetto, technical support and software developer at De Paris Sistemas, Computer Science student at IFC, Arch Linux user" width="100%" />
 
-  <h3>Vicente Pilonetto</h3>
-  <p>Technical Support &amp; Software Developer · Computer Science student · Brazil</p>
   <p>
     <a href="https://www.linkedin.com/in/vicente-dagostin-pilonetto-95a16a336/">LinkedIn</a> ·
     <a href="https://github.com/Vicente-PIlonetto">GitHub</a> ·
@@ -10,7 +8,7 @@
   </p>
 </div>
 
-<img src="./assets/section-about.svg" alt="01 / about_me" width="100%" />
+<img src="./assets/section-about.svg" alt="01 / About me" width="100%" />
 
 I'm Vicente Pilonetto, a Computer Science student and software developer from Brazil, with professional experience in technical support.
 
@@ -20,18 +18,17 @@ I also build applications and internal tools for the problems I run into at work
 
 I believe people who are willing to reinvent themselves are the ones who keep evolving.
 
-```text
-$ cat ~/.config/profile.conf
-role       = technical support / software developer
-work       = De Paris Sistemas (GDOOR support)
-education  = Computer Science, Instituto Federal Catarinense (enrolled)
-languages  = Kotlin / C / C++ / Python / Rust / SQL
-databases  = Firebird / SQLite / PostgreSQL
-spoken     = Portuguese (native) / English (fluent)
-method     = reproduce > read the logs > find the cause > fix > automate
-```
+| Area | Details |
+| --- | --- |
+| **Role** | Technical support / software developer |
+| **Work** | De Paris Sistemas (GDOOR support) |
+| **Education** | Computer Science, Instituto Federal Catarinense (enrolled) |
+| **Languages** | Kotlin · C · C++ · Python · Rust · SQL |
+| **Databases** | Firebird · SQLite · PostgreSQL |
+| **Spoken** | Portuguese (native) · English (fluent) |
+| **Method** | reproduce → read the logs → find the cause → fix → automate |
 
-<img src="./assets/section-experience.svg" alt="02 / experience" width="100%" />
+<img src="./assets/section-experience.svg" alt="02 / Experience" width="100%" />
 
 **Technical Support · De Paris Sistemas** · *current*\
 Support for GDOOR business management software.
@@ -54,7 +51,15 @@ Computer Science, undergraduate (currently enrolled) · Instituto Federal Catari
 **Languages**\
 Portuguese (native) · English (fluent)
 
-<img src="./assets/section-work.svg" alt="03 / projects" width="100%" />
+<img src="./assets/section-work.svg" alt="03 / Projects" width="100%" />
+
+<a href="https://github.com/Vicente-PIlonetto/VytraUI"><img src="./assets/project-vytra.svg" alt="Vytra UI: TypeScript, React, CSS, Python, Qt. In development." width="100%" /></a>
+
+**Vytra UI**: my own design system, and the look of this page. Metro geometry, frosted glass and soft depth, with Dark, Light, OLED and automatic themes.
+
+One token file generates everything: a pure CSS package, React components in TypeScript with a theme provider, and a Python package that themes Qt apps (PySide6/PyQt) and serves the same CSS to Flask, Django or FastAPI. The Qt stylesheet is checked against PySide6 in all themes.
+
+[Repository](https://github.com/Vicente-PIlonetto/VytraUI)
 
 <a href="https://github.com/Vicente-PIlonetto/Listonatha"><img src="./assets/project-listonatha.svg" alt="Listonatha: Kotlin, Jetpack Compose, GraphQL. Released." width="100%" /></a>
 
@@ -106,20 +111,22 @@ Node.js/Express with Socket.IO for real-time messages, SQLite, JWT sessions with
 
 <sub>Only public repositories are listed. "In development" and "prototype" mean the project is not finished.</sub>
 
-<img src="./assets/section-stack.svg" alt="04 / installed_packages" width="100%" />
+<img src="./assets/section-stack.svg" alt="04 / Stack" width="100%" />
 
-<img src="./assets/stack.svg" alt="Languages: Kotlin, C and C++, Python, Rust, SQL, JavaScript, Bash. Frameworks: Jetpack Compose, Room and WorkManager, Apollo GraphQL, FastAPI, React and Vite, Qt6 and PySide6, Godot 4. System: Arch Linux, Windows, Firebird and IBExpert, SQLite and PostgreSQL, Docker and Podman, Proxmox VE, Git, CMake and GCC." width="100%" />
+<img src="./assets/stack.svg" alt="Languages: Kotlin, C and C++, Python, Rust, SQL, JavaScript, TypeScript, Bash. Frameworks: Jetpack Compose, Room and WorkManager, Apollo GraphQL, FastAPI, React and Vite, Qt6 and PySide6, Godot 4. System: Arch Linux, Windows, Firebird and IBExpert, SQLite and PostgreSQL, Docker and Podman, Proxmox VE, Git, CMake and GCC." width="100%" />
 
-<img src="./assets/section-focus.svg" alt="05 / running_services" width="100%" />
+<img src="./assets/section-focus.svg" alt="05 / Focus" width="100%" />
 
 <img src="./assets/focus.svg" alt="Current interests: diagnostic and automation tools for support work, offline-first Android apps, databases, Linux internals, networked tools and low-level programming." width="100%" />
 
-<img src="./assets/section-connect.svg" alt="06 / connect" width="100%" />
+<img src="./assets/section-connect.svg" alt="06 / Connect" width="100%" />
 
 <img src="./assets/footer.svg" alt="Contact details, also listed as links below." width="100%" />
 
 <div align="center">
 
 [LinkedIn](https://www.linkedin.com/in/vicente-dagostin-pilonetto-95a16a336/) · [GitHub](https://github.com/Vicente-PIlonetto) · [All repositories](https://github.com/Vicente-PIlonetto?tab=repositories)
+
+<sub>Designed with <a href="https://github.com/Vicente-PIlonetto/VytraUI">Vytra UI</a> · Vyko</sub>
 
 </div>
