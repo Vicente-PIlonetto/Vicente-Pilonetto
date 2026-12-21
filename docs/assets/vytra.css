@@ -1,0 +1,180 @@
+/* Gerado por scripts/build-tokens.mjs a partir de tokens/vytra.tokens.json. Não edite à mão. */
+:root {
+  --vytra-radius-sm: 2px;
+  --vytra-radius-md: 4px;
+  --vytra-radius-lg: 8px;
+  --vytra-space-xs: 4px;
+  --vytra-space-sm: 8px;
+  --vytra-space-md: 16px;
+  --vytra-space-lg: 24px;
+  --vytra-space-xl: 32px;
+  --vytra-blur: 20px;
+  --vytra-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  --vytra-transition: 180ms ease;
+  --vytra-font: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --vytra-text-caption: 12px;
+  --vytra-text-label: 13px;
+  --vytra-text-body: 15px;
+  --vytra-text-subtitle: 18px;
+  --vytra-text-title: 24px;
+  --vytra-text-display: 32px;
+}
+
+/* Dark é o padrão. */
+:root,
+[data-vytra-theme="dark"] {
+  color-scheme: dark;
+  --vytra-bg: #10141c;
+  --vytra-text: #f1f5f9;
+  --vytra-muted: #a3aec2;
+  --vytra-accent: #8bbcea;
+  --vytra-on-accent: #10141c;
+  --vytra-glass: rgba(255, 255, 255, 0.07);
+  --vytra-glass-solid: #1a1f29;
+  --vytra-border: rgba(255, 255, 255, 0.14);
+  --vytra-danger: #f2a7a0;
+}
+
+[data-vytra-theme="light"] {
+  color-scheme: light;
+  --vytra-bg: #eef2f7;
+  --vytra-text: #10141c;
+  --vytra-muted: #4a5568;
+  --vytra-accent: #2f6ea8;
+  --vytra-on-accent: #ffffff;
+  --vytra-glass: rgba(255, 255, 255, 0.55);
+  --vytra-glass-solid: #ffffff;
+  --vytra-border: rgba(16, 20, 28, 0.12);
+  --vytra-danger: #b4382c;
+}
+
+[data-vytra-theme="oled"] {
+  color-scheme: dark;
+  --vytra-bg: #000000;
+  --vytra-text: #f1f5f9;
+  --vytra-muted: #a3aec2;
+  --vytra-accent: #8bbcea;
+  --vytra-on-accent: #000000;
+  --vytra-glass: rgba(255, 255, 255, 0.06);
+  --vytra-glass-solid: #0d0d0f;
+  --vytra-border: rgba(255, 255, 255, 0.12);
+  --vytra-danger: #f2a7a0;
+}
+
+/* Tema automático: segue o sistema. */
+@media (prefers-color-scheme: light) {
+  [data-vytra-theme="auto"] {
+    color-scheme: light;
+    --vytra-bg: #eef2f7;
+    --vytra-text: #10141c;
+    --vytra-muted: #4a5568;
+    --vytra-accent: #2f6ea8;
+    --vytra-on-accent: #ffffff;
+    --vytra-glass: rgba(255, 255, 255, 0.55);
+    --vytra-glass-solid: #ffffff;
+    --vytra-border: rgba(16, 20, 28, 0.12);
+    --vytra-danger: #b4382c;
+  }
+}
+
+
+/* Vytra UI — componentes em CSS puro. Use com qualquer framework ou HTML.
+   Requer os tokens (o build junta tudo em dist/vytra.css). */
+
+.vytra-root, body.vytra-root {
+  background: var(--vytra-bg);
+  font-family: var(--vytra-font);
+  color: var(--vytra-text);
+  font-size: 15px;
+  line-height: 22px;
+}
+
+/* Superfície de vidro */
+.vytra-surface {
+  background: var(--vytra-glass);
+  -webkit-backdrop-filter: blur(var(--vytra-blur));
+  backdrop-filter: blur(var(--vytra-blur));
+  border: 1px solid var(--vytra-border);
+  border-radius: var(--vytra-radius-md);
+  box-shadow: var(--vytra-shadow);
+  transition: background var(--vytra-transition), border-color var(--vytra-transition), transform var(--vytra-transition);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .vytra-surface { background: var(--vytra-glass-solid); }
+}
+
+/* Botão */
+.vytra-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--vytra-space-sm);
+  min-height: 40px; padding: 0 var(--vytra-space-md);
+  font: 500 13px/18px var(--vytra-font);
+  border-radius: var(--vytra-radius-md);
+  border: 1px solid var(--vytra-border);
+  background: var(--vytra-glass);
+  color: var(--vytra-text);
+  cursor: pointer;
+  transition: background var(--vytra-transition), border-color var(--vytra-transition), transform var(--vytra-transition), opacity var(--vytra-transition);
+}
+.vytra-btn:hover { border-color: var(--vytra-accent); }
+.vytra-btn:active { transform: translateY(1px); }
+.vytra-btn:focus-visible { outline: 2px solid var(--vytra-accent); outline-offset: 2px; }
+.vytra-btn--primary { background: var(--vytra-accent); border-color: var(--vytra-accent); color: var(--vytra-on-accent); }
+.vytra-btn--primary:hover { opacity: .88; }
+.vytra-btn--ghost { background: none; border-color: transparent; }
+.vytra-btn--ghost:hover { background: var(--vytra-glass); border-color: var(--vytra-border); }
+.vytra-btn:disabled { opacity: .45; cursor: not-allowed; transform: none; }
+
+/* Campo */
+.vytra-field { display: flex; flex-direction: column; gap: 6px; }
+.vytra-field__label { font: 500 13px/18px var(--vytra-font); color: var(--vytra-text); }
+.vytra-field__hint { font-size: 12px; line-height: 16px; color: var(--vytra-muted); }
+.vytra-field__hint--error { color: var(--vytra-danger); }
+.vytra-input {
+  min-height: 40px; padding: 0 12px;
+  font: 400 15px/22px var(--vytra-font);
+  color: var(--vytra-text);
+  background: var(--vytra-glass);
+  border: 1px solid var(--vytra-border);
+  border-radius: var(--vytra-radius-md);
+  transition: border-color var(--vytra-transition), box-shadow var(--vytra-transition);
+}
+.vytra-input::placeholder { color: var(--vytra-muted); }
+.vytra-input:focus { outline: none; border-color: var(--vytra-accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--vytra-accent) 30%, transparent); }
+.vytra-input[aria-invalid="true"] { border-color: var(--vytra-danger); }
+
+/* Card / tile */
+.vytra-card { padding: var(--vytra-space-md); display: flex; flex-direction: column; gap: var(--vytra-space-sm); }
+.vytra-card--interactive { cursor: pointer; }
+.vytra-card--interactive:hover { border-color: var(--vytra-accent); transform: translateY(-2px); }
+.vytra-card__title { margin: 0; font-size: 18px; line-height: 26px; font-weight: 500; }
+.vytra-card__meta { margin: 0; font-size: 12px; line-height: 16px; color: var(--vytra-muted); text-transform: uppercase; letter-spacing: .06em; }
+.vytra-card__body { margin: 0; color: var(--vytra-muted); }
+
+/* Navbar */
+.vytra-nav { display: flex; align-items: center; gap: var(--vytra-space-lg); height: 56px; padding: 0 var(--vytra-space-md); border-radius: 0; border-left: 0; border-right: 0; border-top: 0; }
+.vytra-nav__brand { font-size: 18px; font-weight: 500; letter-spacing: -.01em; }
+.vytra-nav__links { display: flex; gap: 4px; margin: 0; padding: 0; list-style: none; flex: 1; }
+.vytra-nav__link {
+  display: block; padding: 6px 12px; border-radius: var(--vytra-radius-md);
+  color: var(--vytra-muted); text-decoration: none; font-size: 13px; font-weight: 500;
+  border-bottom: 2px solid transparent;
+  transition: color var(--vytra-transition), background var(--vytra-transition);
+}
+.vytra-nav__link:hover { color: var(--vytra-text); background: var(--vytra-glass); }
+.vytra-nav__link[aria-current="page"] { color: var(--vytra-text); border-bottom-color: var(--vytra-accent); border-radius: var(--vytra-radius-md) var(--vytra-radius-md) 0 0; }
+.vytra-nav__link:focus-visible { outline: 2px solid var(--vytra-accent); outline-offset: 2px; }
+
+/* Modal */
+.vytra-modal-backdrop { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(0,0,0,0.45); padding: var(--vytra-space-md); }
+.vytra-modal--fixed { position: fixed; }
+.vytra-modal { width: 100%; max-width: 420px; padding: var(--vytra-space-lg); border-radius: var(--vytra-radius-lg); display: flex; flex-direction: column; gap: var(--vytra-space-md); animation: vytra-in 200ms ease both; }
+.vytra-modal__title { margin: 0; font-size: 24px; line-height: 32px; font-weight: 400; }
+.vytra-modal__body { margin: 0; color: var(--vytra-muted); }
+.vytra-modal__actions { display: flex; justify-content: flex-end; gap: var(--vytra-space-sm); }
+@keyframes vytra-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .vytra-modal { animation: none; }
+  .vytra-btn, .vytra-input, .vytra-card, .vytra-surface, .vytra-nav__link { transition: none; }
+  .vytra-card--interactive:hover, .vytra-btn:active { transform: none; }
+}
